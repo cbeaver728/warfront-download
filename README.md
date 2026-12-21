@@ -16,9 +16,15 @@ Play alone against the computer, or with a friend on a second laptop.
 
 [Latest release notes](https://github.com/cbeaver728/warfront-download/releases/latest) · [All releases](https://github.com/cbeaver728/warfront-download/releases)
 
-**[Give troops to an ally](https://github.com/cbeaver728/warfront-download/releases/tag/warfront-2026-12-21-army-gifts) · December 21**
+**[City gunners and synchronized multiplayer starts](https://github.com/cbeaver728/warfront-download/releases/tag/warfront-2026-12-21-synchronized-defense) · December 21**
 
-Use build **095108d** on every computer. Extract the Windows ZIP into a fresh folder and launch **WARFRONT.exe** from there. Back up an older campaign before saving it in this version.
+Use build **cc5220e** on every computer. Extract the Windows ZIP into a fresh folder and launch **WARFRONT.exe** from there. Back up an older campaign before saving it in this version.
+
+The strategy clock waits for everyone to load. Press **P** to pause or resume. Opening the **Esc** menu also pauses the online campaign until everyone closes their menu.
+
+In medium and large city defenses, up to two soldiers start on the wall guns. Press **E** to take over. Use **left-click** for the twin blaster, **right-click** for the heavy cannon and **Z** to zoom. Press **E** again to step back onto the wall.
+
+**[Give troops to an ally](https://github.com/cbeaver728/warfront-download/releases/tag/warfront-2026-12-21-army-gifts) · December 21**
 
 In a team strategy match, select one field army, right-click your ally’s army and choose **Give troops to ally**. Your ally takes control on arrival. To send only part of an army or give units back, choose **Split army by unit** first. You can still join your ally’s battle and play with the combined force.
 
