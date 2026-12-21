@@ -16,7 +16,13 @@ Play alone against the computer, or with a friend on a second laptop.
 
 [Latest release notes](https://github.com/cbeaver728/warfront-download/releases/latest) · [All releases](https://github.com/cbeaver728/warfront-download/releases)
 
-**November 28 battle co-op update.** Play on the same team as a friend against a computer faction. Pick **Battle Game → Play a friend → Same team vs computer**. Both players should use build **123c2b9**. [Two-player co-op](https://github.com/cbeaver728/warfront-download/releases/tag/warfront-2026-11-28-battle-coop)
+**[Give troops to an ally](https://github.com/cbeaver728/warfront-download/releases/tag/warfront-2026-12-21-army-gifts) · December 21**
+
+Use build **095108d** on every computer. Extract the Windows ZIP into a fresh folder and launch **WARFRONT.exe** from there. Back up an older campaign before saving it in this version.
+
+In a team strategy match, select one field army, right-click your ally’s army and choose **Give troops to ally**. Your ally takes control on arrival. To send only part of an army or give units back, choose **Split army by unit** first. You can still join your ally’s battle and play with the combined force.
+
+**November 28 battle co-op update.** Play on the same team as a friend against a computer faction. Pick **Battle Game → Play a friend → Same team vs computer**. [Two-player co-op](https://github.com/cbeaver728/warfront-download/releases/tag/warfront-2026-11-28-battle-coop)
 
 **November 27 army deployment update.** Played battles use the size and composition of the armies you send from strategy. An all-Jedi army can fill every infantry spot, and tank-heavy forces can field more tanks within the existing limits. [Army composition in battle](https://github.com/cbeaver728/warfront-download/releases/tag/warfront-2026-11-27-army-composition)
 
@@ -36,9 +42,9 @@ Play alone against the computer, or with a friend on a second laptop.
 
 **November 24 release checks:** The 040a036 build passed 3,285 Core tests and defense checks across all three capitals. The exact Windows ZIP passed 40 city-defense, 20 visible guardian and 35 sniper checks, plus a multiplayer guardian/result test with simulated 160 ms added round-trip delay and 5% loss of movement/state packets. A 90-second normal-speed capital sample on Iris Xe, Low graphics at 1920×974, averaged **59.2 FPS** (47.6 FPS 1% low), peaking at 1.93 GB private memory. The short performance sample stopped before the battle ended. These are local tests, not a guarantee for every PC or connection. Ground vehicles can still become congested near city terraces. The Mac archive matches Windows content but **has not been run on a Mac**; cloud jobs could not start because of account billing.
 
-**Sharing with friends:** online matches support **two human players** (host plus one guest). Both should extract and launch this same release. Use the stronger PC as host; try Low graphics on integrated GPUs. For different houses, [check that Tailscale establishes a direct connection](https://tailscale.com/docs/reference/connection-types)—a relayed connection can add latency. Avoid background downloads while playing.
+**Sharing with friends** works best when everyone uses the same release. Strategy matches support up to four players on two teams. Use the stronger PC as host and try Low graphics on integrated GPUs. For different houses, [check that Tailscale establishes a direct connection](https://tailscale.com/docs/reference/connection-types)—a relayed connection can add latency. Avoid background downloads while playing.
 
-**Mac is up to date.** The Windows and Mac downloads share build **123c2b9**. All 22 content checks passed, including the Apple Silicon and Intel game files and runtimes. Runtime testing took place on Windows. The Mac download includes everything needed to launch the game.
+**Windows and Mac** share the same multiplayer version. The Mac download supports Apple Silicon and Intel. Both packages passed launch checks on GitHub.
 
 ![Choose Regular or City defender underneath the matching hero](images/capital-guardian.png)
 
@@ -79,7 +85,7 @@ Both of you need **the same version** of the game: download the same release.
 1. Choose **Strategy game** or **Battle game**, then **Play a friend** under Opponent. Host/join controls appear; computer difficulty is hidden.
 2. For a strategy game, the host chooses a faction and world map. For battles, choose **Same team vs computer** or **Opposing teams** under **Team setup**, then choose the arena, faction and attacking or defending role. In co-op, the host also chooses the computer faction. Click **Host a game**.
 3. The guest enters the host's address and clicks **Join friend**. In co-op, press **Ready** for the host's team. In other modes, pick an available faction and press **Ready**.
-4. The host clicks **Start game**. A new strategy match has two human nations; a Battle match deploys directly into the arena.
+4. The host clicks **Start game**. Strategy opens the campaign map. Battle opens the arena.
 
 **Same Wi-Fi:** use the host's Wi-Fi address. **Different houses:** both install [Tailscale](https://tailscale.com/download) and sign in with your own accounts. The host [invites the friend to their network](https://tailscale.com/docs/features/sharing/how-to/invite-any-user), or [shares the host computer](https://tailscale.com/docs/features/sharing) and the friend accepts. Use the host's **Tailscale address** (`100.x.y.z`).
 
