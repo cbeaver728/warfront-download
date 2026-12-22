@@ -16,9 +16,11 @@ Play alone against the computer, or with a friend on a second laptop.
 
 [Latest release notes](https://github.com/cbeaver728/warfront-download/releases/latest) · [All releases](https://github.com/cbeaver728/warfront-download/releases)
 
-**[Iron Gates and squad tactics](https://github.com/cbeaver728/warfront-download/releases/tag/warfront-2026-12-22-iron-gates) · December 22**
+**[Siege mobility and Sandback improvements](https://github.com/cbeaver728/warfront-download/releases/tag/warfront-2026-12-22-siege-recovery) · December 22**
 
-Use build **1198462** on every computer. Extract the Windows ZIP into a fresh folder and launch **WARFRONT.exe** from there. Back up an older campaign before saving it in this version.
+Use build **85e10b7** on every computer. Extract the Windows ZIP into a fresh folder and launch **WARFRONT.exe** from there. Back up an older campaign before saving it in this version.
+
+The east and west command-post stairs have new landings. City defenders can drive around the raised posts, and the Empire Sandback has a stronger gun. Multiplayer guests now see a clear flash when they hit an enemy.
 
 New strategy maps check that every starting city has a nearby Lumber Camp site. Research **Iron Gates** in the Library at Republic Age. Defenders press **E** at an inside switch. Attackers can destroy that switch to open its gate permanently.
 
