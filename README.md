@@ -16,11 +16,13 @@ Play alone against the computer, or with a friend on a second laptop.
 
 [Latest release notes](https://github.com/cbeaver728/warfront-download/releases/latest) · [All releases](https://github.com/cbeaver728/warfront-download/releases)
 
-**[Smaller multiplayer battle updates](https://github.com/cbeaver728/warfront-download/releases/tag/warfront-2026-12-21-battle-network) · December 21**
+**[Iron Gates and squad tactics](https://github.com/cbeaver728/warfront-download/releases/tag/warfront-2026-12-22-iron-gates) · December 22**
 
-Use build **7b034c3** on every computer. Extract the Windows ZIP into a fresh folder and launch **WARFRONT.exe** from there. Back up an older campaign before saving it in this version.
+Use build **1198462** on every computer. Extract the Windows ZIP into a fresh folder and launch **WARFRONT.exe** from there. Back up an older campaign before saving it in this version.
 
-Online battles now send smaller updates for troops, vehicles and the HUD. They keep the same movement precision and army limits. Everyone needs the new version to play together.
+New strategy maps check that every starting city has a nearby Lumber Camp site. Research **Iron Gates** in the Library at Republic Age. Defenders press **E** at an inside switch. Attackers can destroy that switch to open its gate permanently.
+
+Press **Y** to spread your squad out and **T** to regroup. To hit a flying aircraft with a rocket launcher, wait for **LOCKED** and fire normally. Everyone needs this update to play together.
 
 **[City gunners and synchronized multiplayer starts](https://github.com/cbeaver728/warfront-download/releases/tag/warfront-2026-12-21-synchronized-defense) · December 21**
 
