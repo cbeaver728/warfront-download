@@ -16,9 +16,13 @@ Play alone against the computer, or with a friend on a second laptop.
 
 [Latest release notes](https://github.com/cbeaver728/warfront-download/releases/latest) · [All releases](https://github.com/cbeaver728/warfront-download/releases)
 
-**[City gunners and synchronized multiplayer starts](https://github.com/cbeaver728/warfront-download/releases/tag/warfront-2026-12-21-synchronized-defense) · December 21**
+**[Smaller multiplayer battle updates](https://github.com/cbeaver728/warfront-download/releases/tag/warfront-2026-12-21-battle-network) · December 21**
 
-Use build **cc5220e** on every computer. Extract the Windows ZIP into a fresh folder and launch **WARFRONT.exe** from there. Back up an older campaign before saving it in this version.
+Use build **7b034c3** on every computer. Extract the Windows ZIP into a fresh folder and launch **WARFRONT.exe** from there. Back up an older campaign before saving it in this version.
+
+Online battles now send smaller updates for troops, vehicles and the HUD. They keep the same movement precision and army limits. Everyone needs the new version to play together.
+
+**[City gunners and synchronized multiplayer starts](https://github.com/cbeaver728/warfront-download/releases/tag/warfront-2026-12-21-synchronized-defense) · December 21**
 
 The strategy clock waits for everyone to load. Press **P** to pause or resume. Opening the **Esc** menu also pauses the online campaign until everyone closes their menu.
 
