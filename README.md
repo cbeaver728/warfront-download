@@ -16,9 +16,13 @@ Play alone against the computer, or with a friend on a second laptop.
 
 [Latest release notes](https://github.com/cbeaver728/warfront-download/releases/latest) · [All releases](https://github.com/cbeaver728/warfront-download/releases)
 
-**[Siege mobility and Sandback improvements](https://github.com/cbeaver728/warfront-download/releases/tag/warfront-2026-12-22-siege-recovery) · December 22**
+**[Gungan Shield, Booma Catapults and Custom Battles](https://github.com/cbeaver728/warfront-download/releases/tag/warfront-2027-01-01-gungan-siege) · January 1, 2027**
 
-Use build **85e10b7** on every computer. Extract the Windows ZIP into a fresh folder and launch **WARFRONT.exe** from there. Back up an older campaign before saving it in this version.
+Use build **1948f89** on every computer. On Windows, extract the whole ZIP to a fresh folder and run **WARFRONT.exe** from there. The **build-commit.txt** file beside it should start with **1948f89**. Back up older campaigns before saving them in this release.
+
+Try **Custom Battles → Capital**. Give the defenders Gungan Shield and Iron Gates, then add a Booma Catapult to either army. Scroll forward to see where the shot lands and follow its bounce. A General on foot can right-click for a two-target Quick Draw. Destroyed city wall guns need an engineer to repair them.
+
+**[Siege mobility and Sandback improvements](https://github.com/cbeaver728/warfront-download/releases/tag/warfront-2026-12-22-siege-recovery) · December 22**
 
 The east and west command-post stairs have new landings. City defenders can drive around the raised posts, and the Empire Sandback has a stronger gun. Multiplayer guests now see a clear flash when they hit an enemy.
 
