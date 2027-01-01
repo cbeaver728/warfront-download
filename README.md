@@ -16,9 +16,13 @@ Play alone against the computer, or with a friend on a second laptop.
 
 [Latest release notes](https://github.com/cbeaver728/warfront-download/releases/latest) · [All releases](https://github.com/cbeaver728/warfront-download/releases)
 
-**[Gungan Shield, Booma Catapults and Custom Battles](https://github.com/cbeaver728/warfront-download/releases/tag/warfront-2027-01-01-gungan-siege) · January 1, 2027**
+**[Siege tank route recovery](https://github.com/cbeaver728/warfront-download/releases/tag/warfront-2027-01-01-tank-recovery) · January 1, 2027**
 
-Use build **1948f89** on every computer. On Windows, extract the whole ZIP to a fresh folder and run **WARFRONT.exe** from there. The **build-commit.txt** file beside it should start with **1948f89**. Back up older campaigns before saving them in this release.
+Use build **bedced1** on every computer. On Windows, extract the whole ZIP to a fresh folder and run **WARFRONT.exe** from there. The **build-commit.txt** file beside it should start with **bedced1**. Back up older campaigns before saving them in this release.
+
+AI siege tanks can now back away from steep banks and find a route around them. This update also includes the Gungan Shield and Custom Battles changes below.
+
+**[Gungan Shield, Booma Catapults and Custom Battles](https://github.com/cbeaver728/warfront-download/releases/tag/warfront-2027-01-01-gungan-siege) · January 1, 2027**
 
 Try **Custom Battles → Capital**. Give the defenders Gungan Shield and Iron Gates, then add a Booma Catapult to either army. Scroll forward to see where the shot lands and follow its bounce. A General on foot can right-click for a two-target Quick Draw. Destroyed city wall guns need an engineer to repair them.
 
