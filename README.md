@@ -16,9 +16,13 @@ Play alone against the computer, or with a friend on a second laptop.
 
 [Latest release notes](https://github.com/cbeaver728/warfront-download/releases/latest) · [All releases](https://github.com/cbeaver728/warfront-download/releases)
 
-**[Siege tank route recovery](https://github.com/cbeaver728/warfront-download/releases/tag/warfront-2027-01-01-tank-recovery) · January 1, 2027**
+**[Smoother multiplayer strategy](https://github.com/cbeaver728/warfront-download/releases/tag/warfront-2027-01-01-strategy-performance) · January 1, 2027**
 
-Use build **bedced1** on every computer. On Windows, extract the whole ZIP to a fresh folder and run **WARFRONT.exe** from there. The **build-commit.txt** file beside it should start with **bedced1**. Back up older campaigns before saving them in this release.
+Use build **1a9862c** on every computer. On Windows, extract the whole ZIP to a fresh folder and run **WARFRONT.exe** from there. The **build-commit.txt** file beside it should start with **1a9862c**. Back up older campaigns before saving them in this release.
+
+Computer players now spend less time looking for building sites in crowded cities. Both players should update for smoother strategy games. The graphics and unit limits are unchanged.
+
+**[Siege tank route recovery](https://github.com/cbeaver728/warfront-download/releases/tag/warfront-2027-01-01-tank-recovery) · January 1, 2027**
 
 AI siege tanks can now back away from steep banks and find a route around them. This update also includes the Gungan Shield and Custom Battles changes below.
 
